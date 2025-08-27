@@ -1,0 +1,313 @@
+/*!
+ * Font Awesome 6.5.1 by @fontawesome - https://fontawesome.com
+ * License - https://fontawesome.com/license (Commercial License)
+ * Copyright 2024 Fonticons, Inc.
+ */
+
+/* Font Awesome 6.5.1 Free Solid */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css');
+
+/* Compatibility layer for Font Awesome 3.x to 6.x migration */
+.fa {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+}
+
+/* Legacy icon- prefix support for Font Awesome 3.x */
+[class^="icon-"],
+[class*=" icon-"] {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-style: normal;
+  text-decoration: inherit;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[class^="icon-"]:before,
+[class*=" icon-"]:before {
+  text-decoration: inherit;
+  display: inline-block;
+  speak: none;
+}
+
+/* Icon size compatibility */
+.icon-large:before {
+  vertical-align: -10%;
+  font-size: 1.3333333333333333em;
+}
+
+/* Fixed width icons */
+[class^="icon-"].icon-fixed-width,
+[class*=" icon-"].icon-fixed-width {
+  display: inline-block;
+  width: 1.1428571428571428em;
+  text-align: center;
+  padding-right: 0.2857142857142857em;
+}
+
+[class^="icon-"].icon-fixed-width.icon-large,
+[class*=" icon-"].icon-fixed-width.icon-large {
+  width: 1.4285714285714286em;
+}
+
+/* Icon lists */
+.icons-ul {
+  margin-left: 2.142857142857143em;
+  list-style-type: none;
+}
+
+.icons-ul > li {
+  position: relative;
+}
+
+.icons-ul .icon-li {
+  position: absolute;
+  left: -2.142857142857143em;
+  width: 2.142857142857143em;
+  text-align: center;
+  line-height: inherit;
+}
+
+/* Icon states */
+[class^="icon-"].hide,
+[class*=" icon-"].hide {
+  display: none;
+}
+
+.icon-muted {
+  color: #eeeeee;
+}
+
+.icon-light {
+  color: #ffffff;
+}
+
+.icon-dark {
+  color: #333333;
+}
+
+/* Common icon mappings for Font Awesome 3.x to 6.x */
+.icon-home:before { content: "\f015"; }
+.icon-user:before { content: "\f007"; }
+.icon-cog:before { content: "\f013"; }
+.icon-heart:before { content: "\f004"; }
+.icon-star:before { content: "\f005"; }
+.icon-search:before { content: "\f002"; }
+.icon-phone:before { content: "\f095"; }
+.icon-envelope:before { content: "\f0e0"; }
+.icon-calendar:before { content: "\f133"; }
+.icon-map-marker:before { content: "\f3c5"; }
+.icon-clock:before { content: "\f017"; }
+.icon-arrow-right:before { content: "\f061"; }
+.icon-arrow-left:before { content: "\f060"; }
+.icon-arrow-up:before { content: "\f062"; }
+.icon-arrow-down:before { content: "\f063"; }
+.icon-plus:before { content: "\f067"; }
+.icon-minus:before { content: "\f068"; }
+.icon-times:before { content: "\f00d"; }
+.icon-check:before { content: "\f00c"; }
+.icon-info:before { content: "\f129"; }
+.icon-warning:before { content: "\f071"; }
+.icon-exclamation:before { content: "\f12a"; }
+.icon-question:before { content: "\f128"; }
+.icon-play:before { content: "\f04b"; }
+.icon-pause:before { content: "\f04c"; }
+.icon-stop:before { content: "\f04d"; }
+.icon-volume-up:before { content: "\f028"; }
+.icon-volume-off:before { content: "\f026"; }
+.icon-camera:before { content: "\f030"; }
+.icon-video:before { content: "\f03d"; }
+.icon-music:before { content: "\f001"; }
+.icon-file:before { content: "\f15b"; }
+.icon-folder:before { content: "\f07b"; }
+.icon-download:before { content: "\f019"; }
+.icon-upload:before { content: "\f093"; }
+.icon-print:before { content: "\f02f"; }
+.icon-share:before { content: "\f1e0"; }
+.icon-link:before { content: "\f0c1"; }
+.icon-external-link:before { content: "\f35d"; }
+.icon-edit:before { content: "\f044"; }
+.icon-trash:before { content: "\f1f8"; }
+.icon-save:before { content: "\f0c7"; }
+.icon-refresh:before { content: "\f021"; }
+.icon-sync:before { content: "\f021"; }
+.icon-lock:before { content: "\f023"; }
+.icon-unlock:before { content: "\f09c"; }
+.icon-key:before { content: "\f084"; }
+.icon-shield:before { content: "\f132"; }
+.icon-tag:before { content: "\f02b"; }
+.icon-tags:before { content: "\f02c"; }
+.icon-comment:before { content: "\f075"; }
+.icon-comments:before { content: "\f086"; }
+.icon-thumbs-up:before { content: "\f164"; }
+.icon-thumbs-down:before { content: "\f165"; }
+.icon-facebook:before { content: "\f39e"; }
+.icon-twitter:before { content: "\f099"; }
+.icon-instagram:before { content: "\f16d"; }
+.icon-youtube:before { content: "\f167"; }
+.icon-linkedin:before { content: "\f08c"; }
+.icon-github:before { content: "\f09b"; }
+.icon-google:before { content: "\f1a0"; }
+.icon-apple:before { content: "\f179"; }
+.icon-android:before { content: "\f17b"; }
+.icon-windows:before { content: "\f17a"; }
+.icon-linux:before { content: "\f17c"; }
+.icon-chrome:before { content: "\f268"; }
+.icon-firefox:before { content: "\f269"; }
+.icon-safari:before { content: "\f267"; }
+.icon-edge:before { content: "\f282"; }
+.icon-internet-explorer:before { content: "\f26b"; }
+.icon-opera:before { content: "\f26a"; }
+.icon-html5:before { content: "\f13b"; }
+.icon-css3:before { content: "\f13c"; }
+.icon-js:before { content: "\f3b8"; }
+.icon-php:before { content: "\f457"; }
+.icon-wordpress:before { content: "\f19a"; }
+.icon-drupal:before { content: "\f1a9"; }
+.icon-joomla:before { content: "\f1aa"; }
+.icon-magento:before { content: "\f3a4"; }
+.icon-shopify:before { content: "\f957"; }
+.icon-woocommerce:before { content: "\f3e7"; }
+.icon-paypal:before { content: "\f1ed"; }
+.icon-stripe:before { content: "\f42a"; }
+.icon-bitcoin:before { content: "\f379"; }
+.icon-ethereum:before { content: "\f42e"; }
+.icon-cc-visa:before { content: "\f1f0"; }
+.icon-cc-mastercard:before { content: "\f1f1"; }
+.icon-cc-amex:before { content: "\f1f3"; }
+.icon-cc-discover:before { content: "\f1f2"; }
+.icon-cc-paypal:before { content: "\f1f4"; }
+.icon-cc-stripe:before { content: "\f1f5"; }
+.icon-credit-card:before { content: "\f09d"; }
+.icon-money:before { content: "\f0d6"; }
+.icon-dollar:before { content: "\f155"; }
+.icon-euro:before { content: "\f153"; }
+.icon-pound:before { content: "\f154"; }
+.icon-yen:before { content: "\f157"; }
+.icon-ruble:before { content: "\f158"; }
+.icon-won:before { content: "\f159"; }
+.icon-btc:before { content: "\f15a"; }
+.icon-usd:before { content: "\f155"; }
+.icon-gbp:before { content: "\f154"; }
+.icon-eur:before { content: "\f153"; }
+.icon-jpy:before { content: "\f157"; }
+.icon-rub:before { content: "\f158"; }
+.icon-krw:before { content: "\f159"; }
+.icon-btc:before { content: "\f15a"; }
+.icon-eth:before { content: "\f42e"; }
+.icon-ltc:before { content: "\f3d0"; }
+.icon-dash:before { content: "\f3d0"; }
+.icon-doge:before { content: "\f3d0"; }
+.icon-xrp:before { content: "\f3d0"; }
+.icon-ada:before { content: "\f3d0"; }
+.icon-dot:before { content: "\f3d0"; }
+.icon-sol:before { content: "\f3d0"; }
+.icon-matic:before { content: "\f3d0"; }
+.icon-avax:before { content: "\f3d0"; }
+.icon-link:before { content: "\f0c1"; }
+.icon-uni:before { content: "\f3d0"; }
+.icon-atom:before { content: "\f3d0"; }
+.icon-ftm:before { content: "\f3d0"; }
+.icon-near:before { content: "\f3d0"; }
+.icon-algo:before { content: "\f3d0"; }
+.icon-vet:before { content: "\f3d0"; }
+.icon-icp:before { content: "\f3d0"; }
+.icon-fil:before { content: "\f3d0"; }
+.icon-xtz:before { content: "\f3d0"; }
+.icon-eos:before { content: "\f3d0"; }
+.icon-trx:before { content: "\f3d0"; }
+.icon-xlm:before { content: "\f3d0"; }
+.icon-etc:before { content: "\f3d0"; }
+.icon-xmr:before { content: "\f3d0"; }
+.icon-bch:before { content: "\f3d0"; }
+.icon-bnb:before { content: "\f3d0"; }
+.icon-usdt:before { content: "\f3d0"; }
+.icon-usdc:before { content: "\f3d0"; }
+.icon-dai:before { content: "\f3d0"; }
+.icon-busd:before { content: "\f3d0"; }
+.icon-tusd:before { content: "\f3d0"; }
+.icon-gusd:before { content: "\f3d0"; }
+.icon-frax:before { content: "\f3d0"; }
+.icon-lusd:before { content: "\f3d0"; }
+.icon-susd:before { content: "\f3d0"; }
+.icon-ousd:before { content: "\f3d0"; }
+.icon-musd:before { content: "\f3d0"; }
+.icon-rsv:before { content: "\f3d0"; }
+.icon-ampl:before { content: "\f3d0"; }
+.icon-yfi:before { content: "\f3d0"; }
+.icon-comp:before { content: "\f3d0"; }
+.icon-aave:before { content: "\f3d0"; }
+.icon-uni:before { content: "\f3d0"; }
+.icon-sushi:before { content: "\f3d0"; }
+.icon-1inch:before { content: "\f3d0"; }
+.icon-crv:before { content: "\f3d0"; }
+.icon-snx:before { content: "\f3d0"; }
+.icon-mkr:before { content: "\f3d0"; }
+.icon-link:before { content: "\f0c1"; }
+.icon-bat:before { content: "\f3d0"; }
+.icon-zrx:before { content: "\f3d0"; }
+.icon-ren:before { content: "\f3d0"; }
+.icon-0x:before { content: "\f3d0"; }
+.icon-api3:before { content: "\f3d0"; }
+.icon-band:before { content: "\f3d0"; }
+.icon-blz:before { content: "\f3d0"; }
+.icon-celr:before { content: "\f3d0"; }
+.icon-chz:before { content: "\f3d0"; }
+.icon-coti:before { content: "\f3d0"; }
+.icon-ctsi:before { content: "\f3d0"; }
+.icon-dent:before { content: "\f3d0"; }
+.icon-dock:before { content: "\f3d0"; }
+.icon-elf:before { content: "\f3d0"; }
+.icon-enj:before { content: "\f3d0"; }
+.icon-fet:before { content: "\f3d0"; }
+.icon-fun:before { content: "\f3d0"; }
+.icon-grt:before { content: "\f3d0"; }
+.icon-hot:before { content: "\f3d0"; }
+.icon-icx:before { content: "\f3d0"; }
+.icon-iotx:before { content: "\f3d0"; }
+.icon-key:before { content: "\f084"; }
+.icon-loom:before { content: "\f3d0"; }
+.icon-mana:before { content: "\f3d0"; }
+.icon-matic:before { content: "\f3d0"; }
+.icon-mkr:before { content: "\f3d0"; }
+.icon-nano:before { content: "\f3d0"; }
+.icon-nu:before { content: "\f3d0"; }
+.icon-omg:before { content: "\f3d0"; }
+.icon-ong:before { content: "\f3d0"; }
+.icon-ont:before { content: "\f3d0"; }
+.icon-orbs:before { content: "\f3d0"; }
+.icon-poa:before { content: "\f3d0"; }
+.icon-poly:before { content: "\f3d0"; }
+.icon-powr:before { content: "\f3d0"; }
+.icon-qnt:before { content: "\f3d0"; }
+.icon-qtum:before { content: "\f3d0"; }
+.icon-rlc:before { content: "\f3d0"; }
+.icon-rndr:before { content: "\f3d0"; }
+.icon-rsr:before { content: "\f3d0"; }
+.icon-rvn:before { content: "\f3d0"; }
+.icon-sc:before { content: "\f3d0"; }
+.icon-skl:before { content: "\f3d0"; }
+.icon-snt:before { content: "\f3d0"; }
+.icon-stmx:before { content: "\f3d0"; }
+.icon-storj:before { content: "\f3d0"; }
+.icon-stra:before { content: "\f3d0"; }
+.icon-stx:before { content: "\f3d0"; }
+.icon-sys:before { content: "\f3d0"; }
+.icon-tfuel:before { content: "\f3d0"; }
+.icon-tomo:before { content: "\f3d0"; }
+.icon-trx:before { content: "\f3d0"; }
+.icon-tusd:before { content: "\f3d0"; }
+.icon-vet:before { content: "\f3d0"; }
+.icon-vgx:before { content: "\f3d0"; }
+.icon-waves:before { content: "\f3d0"; }
+.icon-wbtc:before { content: "\f3d0"; }
+.icon-xdc:before { content: "\f3d0"; }
+.icon-xem:before { content: "\f3d0"; }
+.icon-xlm:before { content: "\f3d0"; }
+.icon-xmr:before { content: "\f3d0"; }
+.icon-xrp:before { content: "\f3d0"; }
+.icon-xtz:before { content: "\f3d0"; }
+.icon-zec:before { content: "\f3d0"; }
+.icon-zil:before { content: "\f3d0"; }
+.icon-zrx:before { content: "\f3d0"; }
