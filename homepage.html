@@ -5,7 +5,6 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
         <link rel="dns-prefetch" href="https://google-analytics.com/">
-        <link rel="stylesheet" href="./homepage_files/skp1edl.css">
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
 	
@@ -17,14 +16,11 @@
 	<script type="text/javascript" async="" src="./homepage_files/analytics.js"></script><script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://keansburgamusementpark.com/","url":"https://keansburgamusementpark.com/","name":"Homepage - Keansburg Amusement Park &amp; Runaway Rapids Waterpark","isPartOf":{"@id":"https://keansburgamusementpark.com/#website"},"datePublished":"2024-03-03T20:10:22+00:00","dateModified":"2025-08-20T16:37:15+00:00","breadcrumb":{"@id":"https://keansburgamusementpark.com/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://keansburgamusementpark.com/"]}]},{"@type":"BreadcrumbList","@id":"https://keansburgamusementpark.com/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://keansburgamusementpark.com/#website","url":"https://keansburgamusementpark.com/","name":"Keansburg Amusement Park &amp; Runaway Rapids Waterpark","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://keansburgamusementpark.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"}]}</script>
 	<!-- / Yoast SEO plugin. -->
 
-
-<link rel="dns-prefetch" href="https://netdna.bootstrapcdn.com/">
-
-<!-- removed flexslider.css -->
-<link rel="stylesheet" id="owl-carousel-css" href="./homepage_files/owl.carousel.css" type="text/css" media="all">
-<link rel="stylesheet" id="owl-theme-css" href="./homepage_files/owl.theme.css" type="text/css" media="all">
-<link rel="stylesheet" id="font-awesome-css" href="./assets/css/font-awesome-unified.css" type="text/css" media="all">
-<link rel="stylesheet" id="cherry-plugin-css" href="./homepage_files/cherry-plugin.css" type="text/css" media="all">
+<!-- Consolidated CSS and JS -->
+<link rel="stylesheet" href="./assets/css/main.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 <style id="classic-theme-styles-inline-css" type="text/css">
 /*! This file is auto-generated */
 .wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
@@ -48,8 +44,7 @@
 
 
 
-<link rel="stylesheet" id="brands-styles-css" href="./homepage_files/brands.css" type="text/css" media="all">
-<link rel="stylesheet" id="styles-css" href="./homepage_files/style.css" type="text/css" media="all">
+
 <style id="akismet-widget-style-inline-css" type="text/css">
 
 			.a-stats {
@@ -112,10 +107,8 @@
 </style>
 <link rel="stylesheet" id="js_composer_front-css" href="./homepage_files/js_composer.min.css" type="text/css" media="all">
 
-<script type="text/javascript" src="./homepage_files/jquery.min.js" id="jquery-core-js"></script>
-		<!-- Temporarily commented out for testing: <script type="text/javascript" src="./homepage_files/jquery-migrate.min.js" id="jquery-migrate-js"></script> -->
-<script type="text/javascript" src="./homepage_files/jquery.easing.1.3.js" id="easing-js"></script>
-<!-- removed elastislide js -->
+<!-- jQuery from CDN -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
 
 
@@ -1301,28 +1294,13 @@ var vcData = {"currentTheme":{"slug":"keansburg"}};
 <script type="text/javascript" src="./homepage_files/js_composer_front.min.js" id="wpb_composer_front_js-js"></script>
         <script defer="" type="text/javascript" src="./homepage_files/akismet-frontend.js" id="akismet-frontend-js"></script>
         
-        <!-- Netlify Forms JavaScript -->
-        <script>
-            document.addEventListener('DOMContentLoaded', function() {
-                const form = document.querySelector('form[name="contact"]');
-                const thankYouMessage = document.getElementById('thank-you-message');
-                
-                if (form) {
-                    form.addEventListener('submit', function(e) {
-                        // Show thank you message after form submission
-                        setTimeout(function() {
-                            if (thankYouMessage) {
-                                thankYouMessage.style.display = 'block';
-                                form.style.display = 'none';
-                            }
-                        }, 1000);
-                    });
-                }
-            });
-        </script>
+
         
-        <!-- Enhancements -->
+                <!-- Consolidated JS -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+        <script src="./assets/js/init-sliders.js"></script>
         <script src="./assets/js/enhancements.js"></script>
+        <script src="./assets/js/main.js"></script>
         
         <div id="mobile-menu">
             

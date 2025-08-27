@@ -1,0 +1,357 @@
+/* Main CSS Bundle - Consolidated from homepage_files */
+
+/* Custom styles from brands.css */
+.tax-product_brand .brand-description {
+    overflow: hidden;
+    zoom: 1;
+}
+
+.tax-product_brand .brand-description img.brand-thumbnail {
+    width: 25%;
+    float: right;
+}
+
+.tax-product_brand .brand-description .text {
+    width: 72%;
+    float: left;
+}
+
+.widget_brand_description img {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    margin: 0 0 1em;
+}
+
+ul.brand-thumbnails {
+    margin-left: 0;
+    margin-bottom: 0;
+    clear: both;
+    list-style: none;
+}
+
+ul.brand-thumbnails:before {
+    clear: both;
+    content: "";
+    display: table;
+}
+
+ul.brand-thumbnails:after {
+    clear: both;
+    content: "";
+    display: table;
+}
+
+ul.brand-thumbnails li {
+    float: left;
+    margin: 0 3.8% 1em 0;
+    padding: 0;
+    position: relative;
+    width: 22.05%;
+}
+
+ul.brand-thumbnails.fluid-columns li {
+    width: auto;
+}
+
+ul.brand-thumbnails:not(.fluid-columns) li.first {
+    clear: both;
+}
+
+ul.brand-thumbnails:not(.fluid-columns) li.last {
+    margin-right: 0;
+}
+
+ul.brand-thumbnails.columns-1 li {
+    width: 100%;
+    margin-right: 0;
+}
+
+ul.brand-thumbnails.columns-2 li {
+    width: 48%;
+}
+
+ul.brand-thumbnails.columns-3 li {
+    width: 30.75%;
+}
+
+ul.brand-thumbnails.columns-5 li {
+    width: 16.95%;
+}
+
+ul.brand-thumbnails.columns-6 li {
+    width: 13.5%;
+}
+
+.brand-thumbnails li img {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+    ul.brand-thumbnails:not(.fluid-columns) li {
+        width: 48% !important;
+    }
+    
+    ul.brand-thumbnails:not(.fluid-columns) li.first {
+        clear: none;
+    }
+    
+    ul.brand-thumbnails:not(.fluid-columns) li.last {
+        margin-right: 3.8%;
+    }
+    
+    ul.brand-thumbnails:not(.fluid-columns) li:nth-of-type(odd) {
+        clear: both;
+    }
+    
+    ul.brand-thumbnails:not(.fluid-columns) li:nth-of-type(even) {
+        margin-right: 0;
+    }
+}
+
+.brand-thumbnails-description li {
+    text-align: center;
+}
+
+.brand-thumbnails-description li .term-thumbnail img {
+    display: inline;
+}
+
+.brand-thumbnails-description li .term-description {
+    margin-top: 1em;
+    text-align: left;
+}
+
+#brands_a_z h3:target {
+    text-decoration: underline;
+}
+
+ul.brands_index {
+    list-style: none outside;
+    overflow: hidden;
+    zoom: 1;
+}
+
+ul.brands_index li {
+    float: left;
+    margin: 0 2px 2px 0;
+}
+
+ul.brands_index li a,
+ul.brands_index li span {
+    border: 1px solid #ccc;
+    padding: 6px;
+    line-height: 1em;
+    float: left;
+    text-decoration: none;
+}
+
+ul.brands_index li span {
+    border-color: #eee;
+    color: #ddd;
+}
+
+ul.brands_index li a:hover {
+    border-width: 2px;
+    padding: 5px;
+    text-decoration: none;
+}
+
+ul.brands_index li a.active {
+    border-width: 2px;
+    padding: 5px;
+}
+
+div#brands_a_z a.top {
+    border: 1px solid #ccc;
+    padding: 4px;
+    line-height: 1em;
+    float: right;
+    text-decoration: none;
+    font-size: .8em;
+}
+
+/* Custom styles from styles.css (Contact Form 7) */
+.wpcf7 .screen-reader-response {
+    position: absolute;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    clip-path: inset(50%);
+    height: 1px;
+    width: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    word-wrap: normal !important;
+}
+
+.wpcf7 form .wpcf7-response-output {
+    margin: 2em 0.5em 1em;
+    padding: 0.2em 1em;
+    border: 2px solid #00a0d2;
+}
+
+.wpcf7 form.init .wpcf7-response-output,
+.wpcf7 form.resetting .wpcf7-response-output,
+.wpcf7 form.submitting .wpcf7-response-output {
+    display: none;
+}
+
+.wpcf7 form.sent .wpcf7-response-output {
+    border-color: #46b450;
+}
+
+.wpcf7 form.failed .wpcf7-response-output,
+.wpcf7 form.aborted .wpcf7-response-output {
+    border-color: #dc3232;
+}
+
+.wpcf7 form.spam .wpcf7-response-output {
+    border-color: #f56e28;
+}
+
+.wpcf7 form.invalid .wpcf7-response-output,
+.wpcf7 form.unaccepted .wpcf7-response-output,
+.wpcf7 form.payment-required .wpcf7-response-output {
+    border-color: #ffb900;
+}
+
+.wpcf7-form-control-wrap {
+    position: relative;
+}
+
+.wpcf7-not-valid-tip {
+    color: #dc3232;
+    font-size: 1em;
+    font-weight: normal;
+    display: block;
+}
+
+.use-floating-validation-tip .wpcf7-not-valid-tip {
+    position: relative;
+    top: -2ex;
+    left: 1em;
+    z-index: 100;
+    border: 1px solid #dc3232;
+    background: #fff;
+    padding: .2em .8em;
+    width: 24em;
+}
+
+.wpcf7-list-item {
+    display: inline-block;
+    margin: 0 0 0 1em;
+}
+
+.wpcf7-list-item-label::before,
+.wpcf7-list-item-label::after {
+    content: " ";
+}
+
+.wpcf7-spinner {
+    visibility: hidden;
+    display: inline-block;
+    background-color: #23282d;
+    opacity: 0.75;
+    width: 24px;
+    height: 24px;
+    border: none;
+    border-radius: 100%;
+    padding: 0;
+    margin: 0 24px;
+    position: relative;
+}
+
+form.submitting .wpcf7-spinner {
+    visibility: visible;
+}
+
+.wpcf7-spinner::before {
+    content: '';
+    position: absolute;
+    background-color: #fbfbfc;
+    top: 4px;
+    left: 4px;
+    width: 6px;
+    height: 6px;
+    border: none;
+    border-radius: 100%;
+    transform-origin: 8px 8px;
+    animation-name: spin;
+    animation-duration: 1000ms;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wpcf7-spinner::before {
+        animation-name: blink;
+        animation-duration: 2000ms;
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes blink {
+    from {
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+.wpcf7 [inert] {
+    opacity: 0.5;
+}
+
+.wpcf7 input[type="file"] {
+    cursor: pointer;
+}
+
+.wpcf7 input[type="file"]:disabled {
+    cursor: default;
+}
+
+.wpcf7 .wpcf7-submit:disabled {
+    cursor: not-allowed;
+}
+
+.wpcf7 input[type="url"],
+.wpcf7 input[type="email"],
+.wpcf7 input[type="tel"] {
+    direction: ltr;
+}
+
+.wpcf7-reflection > output {
+    display: list-item;
+    list-style: none;
+}
+
+.wpcf7-reflection > output[hidden] {
+    display: none;
+}
+
+/* Custom inline styles from homepage.html */
+#marquee .wpb_raw_html {
+    margin-bottom: 0 !important;
+    background-color: #ffb300;
+    padding-top: 7px;
+    color: #fff;
+    font-weight: bold;
+}
