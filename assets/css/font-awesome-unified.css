@@ -7,6 +7,9 @@
 /* Font Awesome 6.5.1 Free Solid */
 @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css');
 
+/* Fallback for Font Awesome loading issues */
+@import url('https://use.fontawesome.com/releases/v6.5.1/css/all.css');
+
 /* Compatibility layer for Font Awesome 3.x to 6.x migration */
 .fa {
   font-family: "Font Awesome 6 Free";
@@ -311,3 +314,52 @@
 .icon-zec:before { content: "\f3d0"; }
 .icon-zil:before { content: "\f3d0"; }
 .icon-zrx:before { content: "\f3d0"; }
+
+/* Shopping cart icon definition */
+.fa-shopping-cart:before { content: "\f07a"; }
+
+/* Alternative shopping cart icon using Unicode */
+.fa-shopping-cart-alt:before { content: "🛒"; }
+
+/* Screen reader only class for accessibility */
+.sr-only {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+}
+
+/* Cart icon styling */
+.fa-shopping-cart {
+    font-size: 1.2em;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+/* Ensure cart icons are properly aligned in navigation */
+.cart a .fa-shopping-cart {
+    margin-right: 0;
+}
+
+/* Additional cart icon fixes */
+.cart a i.fa-shopping-cart {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-style: normal;
+    text-decoration: inherit;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Unicode cart icon styling */
+.cart-icon {
+    font-size: 1.2em;
+    vertical-align: middle;
+    display: inline-block;
+    line-height: 1;
+}
