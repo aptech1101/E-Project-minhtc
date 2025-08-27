@@ -1,0 +1,55 @@
+# Redirect homepage
+/ /index.html 200
+
+# Redirect các trang chính
+/homepage /index.html 200
+/buy-tickets /buy-tickets.html 200
+/dining /dining.html 200
+/employment /employment.html 200
+/groups /groups.html 200
+/keansburg-park /keansburg-park.html 200
+/media-press /media-press.html 200
+/plan-visit /plan-visit.html 200
+/privacy-policy /privacy-policy.html 200
+/runaway-rapids /runaway-rapids.html 200
+
+# Redirect các trang Blank-pages
+/rides /Blank-pages/rides.html 200
+/go-karts /Blank-pages/go-karts.html 200
+/slides /Blank-pages/slides.html 200
+/beach /Blank-pages/beach.html 200
+/arcades /Blank-pages/arcades.html 200
+/fishing-pier /Blank-pages/fishing-pier.html 200
+/park-emporium /Blank-pages/park-emporium.html 200
+/kiddie-lagoon /Blank-pages/kiddie-lagoon.html 200
+/hot-tub-warming-pools /Blank-pages/hot-tub-warming-pools.html 200
+/changing-rooms /Blank-pages/changing-rooms.html 200
+/lockers /Blank-pages/lockers.html 200
+/flavor-burst /Blank-pages/flavor-burst.html 200
+/boardwalk-grill /Blank-pages/boardwalk-grill.html 200
+/cotton-candy /Blank-pages/cotton-candy.html 200
+/zeppole /Blank-pages/zeppole.html 200
+/mambo-nandos /Blank-pages/mambo-nandos.html 200
+/glendas-great-fries /Blank-pages/glendas-great-fries.html 200
+/candid-confections /Blank-pages/candid-confections.html 200
+/group-packages /Blank-pages/group-packages.html 200
+/birthday-packages /Blank-pages/birthday-packages.html 200
+/fundraising /Blank-pages/fundraising.html 200
+/general-information /Blank-pages/general-information.html 200
+/directions-parking /Blank-pages/directions-parking.html 200
+/history /Blank-pages/history.html 200
+/keansburg-news /Blank-pages/keansburg-news.html 200
+/accommodations /Blank-pages/accommodations.html 200
+/service-animals /Blank-pages/service-animals.html 200
+/location-shoots /Blank-pages/location-shoots.html 200
+/events /Blank-pages/events.html 200
+/ride-ticket-information /Blank-pages/ride-ticket-information.html 200
+/discounts-specials /Blank-pages/discounts-specials.html 200
+/ticket-information /Blank-pages/ticket-information.html 200
+/cart /Blank-pages/cart.html 200
+/informacion-general /Blank-pages/informacion-general.html 200
+/informacion-de-los-boletos /Blank-pages/informacion-de-los-boletos.html 200
+/descuentos-especiales /Blank-pages/descuentos-especiales.html 200
+
+# Fallback cho 404
+/* /index.html 200
